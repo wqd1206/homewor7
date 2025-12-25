@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kiwiw\\OneDrive\\\u684C\u9762\\\u7A0B\u5F0F\\HW1225\\p15\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C981FC5-06E5-4792-92BC-30778115D359}|p15\\p15.vcxproj|C:\\Users\\kiwiw\\OneDrive\\\u684C\u9762\\\u7A0B\u5F0F\\HW1225\\p15\\p15\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4C981FC5-06E5-4792-92BC-30778115D359}|p15\\p15.vcxproj|solutionrelative:p15\\Source.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Source.cpp",
+              "DocumentMoniker": "C:\\Users\\kiwiw\\OneDrive\\\u684C\u9762\\\u7A0B\u5F0F\\HW1225\\p15\\p15\\Source.cpp",
+              "RelativeDocumentMoniker": "p15\\Source.cpp",
+              "ToolTip": "C:\\Users\\kiwiw\\OneDrive\\\u684C\u9762\\\u7A0B\u5F0F\\HW1225\\p15\\p15\\Source.cpp",
+              "RelativeToolTip": "p15\\Source.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-25T10:11:44.89Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+﻿  Source.cpp
+C:\Users\kiwiw\OneDrive\桌面\程式\HW1225\p17\p17\Source.cpp(22,26): warning C4267: '=': 將 'size_t' 轉換為 'int'，資料可能遺失
+  p17.vcxproj -> C:\Users\kiwiw\OneDrive\桌面\程式\HW1225\p17\x64\Debug\p17.exe
